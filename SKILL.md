@@ -28,6 +28,8 @@
 
 - Analyze each uploaded photo for category, subcategory, colors, season, warmth, formality, style tags, and occasion fit. Show the result for the user to confirm or edit before saving.
 
+- After an item is recognized and saved, automatically generate a clean single-item product image: only the item itself on a plain white background, centered and fully visible, with no person, no background scene, and no other items. Read [the product image guide](references/product-image.md) before implementing this. Keep the original photos on the item detail page, use the product image as the cover in the wardrobe grid, outfit suggestions, and wear history, show generating/done/failed status with retry, and let the user refine and regenerate with confirmation before replacing a saved product image.
+
 - Provide search, category filters, item detail views, editing, deletion with confirmation, and a way to add or remove photos from an existing item.
 
 - Keep personal photos and body data private to the user. Do not seed the app with another person’s wardrobe, location, preferences, photos, or body data.
@@ -84,7 +86,7 @@
 
 ## Verify before delivery
 
-- Test batch upload, grouped photos, item counts, category counts, editing, deletion, refresh persistence, language switching, weather loading, occasion switching, wear logging, repeat avoidance, and model image failure handling, and standing and sitting model pose generation for the same outfit.
+- Test batch upload, grouped photos, item counts, category counts, editing, deletion, refresh persistence, language switching, weather loading, occasion switching, wear logging, repeat avoidance, and model image failure handling, and standing and sitting model pose generation for the same outfit. Also test clean single-item product image generation after saving an item: no person and no background, original photo retained, failure retry, and confirmation before a regenerated image replaces the saved one.
 
 - Verify that test items and test profile data do not remain in the user’s live wardrobe.
 

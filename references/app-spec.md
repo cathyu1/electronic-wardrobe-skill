@@ -3,9 +3,9 @@
 ## Core screens
 
 - Today: weather, occasion picker, outfit options, styling notes, wear button, and model image action with standing and sitting pose choices.
-- Wardrobe: total count, category counts, search, filters, and item grid.
-- Add items: camera capture, repeated capture, album multi-select, grouped photos, recognition review, and save.
-- Item detail: all photos, editable tags, wear history, and delete.
+- Wardrobe: total count, category counts, search, filters, and item grid using clean single-item product images as covers, plus a "generate all missing product images" action when some items lack one.
+- Add items: camera capture, repeated capture, album multi-select, grouped photos, recognition review, and save. After saving, a clean single-item product image (no person, no background) is generated automatically.
+- Item detail: product image with generating/done/failed status, refinement notes and regenerate with confirmation before replacing, original photos, editable tags, wear history, and delete.
 - History: outfits worn by date.
 - Profile and settings: model photo, body data, language, units, location, timezone, repeat rules, style preferences, and daily refresh.
 
@@ -13,6 +13,7 @@
 
 - `items`: id, name, category_id, subcategory, colors, seasons, warmth, formality, style_tags, occasion_tags, notes, created_at, updated_at.
 - `item_photos`: id, item_id, photo reference, sort order, is_primary.
+- `product_images`: id, item_id, image reference, status (`generating`, `done`, or `failed`), error, refinement notes, pending replacement image reference, created_at. One saved product image per item; a regenerated image stays pending until the user confirms replacing the saved one.
 - `outfits`: id, date, occasion_id, item_ids, explanation, created_at.
 - `model_images`: id, outfit_id, pose (`standing` or `sitting`), image reference, pose notes, created_at. One outfit may have both a standing and a sitting image.
 - `wear_logs`: id, date, outfit_id, item_ids, notes.
@@ -33,3 +34,5 @@ Store height in centimeters, weight in kilograms, measurements in centimeters, a
 - Switch occasion and confirm recommendations change appropriately.
 - Remove the model profile and confirm generated-image actions explain what is missing.
 - Generate standing and sitting model images for the same outfit and confirm both are saved with localized pose labels and the same outfit items.
+- Save an item from a photo that includes a person or a busy background and confirm a clean single-item product image is generated with no person and no background, becomes the wardrobe cover, and the original photo remains on the item detail page.
+- Simulate a product image failure and confirm the original photo still shows with a retry action; regenerate and confirm the new image replaces the saved one only after user confirmation.

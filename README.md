@@ -28,6 +28,7 @@ Illustrative mockups with fictional items and a fictional model. Your own wardro
 - Group front, back, and detail photos under one item without double counting
 - Clear total and per-category item counts
 - Automatic recognition of category, color, season, and style for you to confirm or edit
+- Clean single-item product images generated automatically after saving: no person, no background, just the item on a plain white background, with your original photos kept in the item details
 - Daily outfits from clothes you actually own
 - Weather and occasion aware recommendations
 - Wear history with configurable repeat rules
@@ -88,6 +89,7 @@ Only upload a model reference photo and body data if you are comfortable doing s
 - `references/app-spec.md`: screens, data model, and acceptance checks
 - `references/outfit-rules.md`: recommendation and repeat logic
 - `references/model-image.md`: model profile and image generation rules
+- `references/product-image.md`: clean single-item product image rules
 - `examples/example-requests.md`: requests in several languages
 - `assets/`: illustrative preview images for this README
 
@@ -103,7 +105,7 @@ MIT. See [LICENSE](LICENSE).
 
 语言和单位都可以自己选。身高可选厘米或英尺英寸，体重可选公斤或磅，三围可选厘米或英寸，温度可选摄氏度或华氏度。
 
-上方 Preview 是效果示意图，里面的衣服和模特都是虚构示例；你自己的电子衣柜会按你的衣服、语言、单位、所在地和风格偏好来搭建。模特效果图可以生成站姿和放松的坐姿，同一套衣服两种姿势都可以，头部方向、手部姿势、包包摆放等细节也可以按你的要求调整后重新生成。
+上方 Preview 是效果示意图，里面的衣服和模特都是虚构示例；你自己的电子衣柜会按你的衣服、语言、单位、所在地和风格偏好来搭建。衣服识别保存后会自动生成干净的单品图：无背景、无人物，只留单品本身在纯白底上，原始照片保留在详情页里。模特效果图可以生成站姿和放松的坐姿，同一套衣服两种姿势都可以，头部方向、手部姿势、包包摆放等细节也可以按你的要求调整后重新生成。
 
 安装时把本文件夹复制到 `~/workspace/custom-skills/electronic_wardrobe/`，然后对 Muse 说：“用电子衣柜 skill 帮我搭建衣柜。”
 
