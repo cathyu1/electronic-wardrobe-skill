@@ -4,6 +4,18 @@ Build your own persistent electronic wardrobe with Muse. Photograph your clothes
 
 Choose your own app language and your own units. Height can be centimeters or feet and inches, weight can be kilograms or pounds, body measurements can be centimeters or inches, and temperature can be Celsius or Fahrenheit.
 
+## Preview
+
+Illustrative mockups with fictional items and a fictional model. Your own wardrobe app is built around your clothes, language, units, location, and style preferences.
+
+| Wardrobe overview | Daily outfit |
+| --- | --- |
+| <img src="assets/wardrobe-overview.webp" alt="Electronic wardrobe overview with total and category counts" width="320"> | <img src="assets/daily-outfit.webp" alt="Daily outfit recommendation based on weather and occasion" width="320"> |
+
+| Language and units | Model preview |
+| --- | --- |
+| <img src="assets/language-units.webp" alt="Language and unit settings" width="320"> | <img src="assets/model-preview.webp" alt="Realistic full-body model preview wearing a recommended outfit" width="320"> |
+
 ## Features
 
 - Camera capture, repeated capture, and multi-select from your photo album
@@ -72,6 +84,7 @@ Only upload a model reference photo and body data if you are comfortable doing s
 - `references/outfit-rules.md`: recommendation and repeat logic
 - `references/model-image.md`: model profile and image generation rules
 - `examples/example-requests.md`: requests in several languages
+- `assets/`: illustrative preview images for this README
 
 ## License
 
@@ -84,6 +97,8 @@ MIT. See [LICENSE](LICENSE).
 用 Muse 搭建属于你自己的电子衣柜。你可以拍照或从相册批量存入衣服、鞋、包和配饰，按分类查看数量，并根据天气、场合、个人风格和最近穿过什么，获得每日穿搭建议。
 
 语言和单位都可以自己选。身高可选厘米或英尺英寸，体重可选公斤或磅，三围可选厘米或英寸，温度可选摄氏度或华氏度。
+
+上方 Preview 是效果示意图，里面的衣服和模特都是虚构示例；你自己的电子衣柜会按你的衣服、语言、单位、所在地和风格偏好来搭建。
 
 安装时把本文件夹复制到 `~/workspace/custom-skills/electronic_wardrobe/`，然后对 Muse 说：“用电子衣柜 skill 帮我搭建衣柜。”
 
