@@ -1,0 +1,90 @@
+# Electronic Wardrobe Skill for Muse
+
+Build your own persistent electronic wardrobe with Muse. Photograph your clothes, shoes, bags, and accessories, organize them by category, and get daily outfit ideas based on the weather, the occasion, your style preferences, and what you wore recently.
+
+Choose your own app language and your own units. Height can be centimeters or feet and inches, weight can be kilograms or pounds, body measurements can be centimeters or inches, and temperature can be Celsius or Fahrenheit.
+
+## Features
+
+- Camera capture, repeated capture, and multi-select from your photo album
+- Add a large wardrobe gradually instead of all at once
+- Group front, back, and detail photos under one item without double counting
+- Clear total and per-category item counts
+- Automatic recognition of category, color, season, and style for you to confirm or edit
+- Daily outfits from clothes you actually own
+- Weather and occasion aware recommendations
+- Wear history with configurable repeat rules
+- Optional realistic full-body model images using your own reference photo and body data
+- User-selected language, including languages beyond the built-in examples
+- User-selected height, weight, measurement, temperature, shoe-size, date, and time units
+- Private by design: your photos and body data stay in your own Muse wardrobe
+
+## Install
+
+Copy this folder into your Muse custom skills directory as `electronic_wardrobe`:
+
+```text
+~/workspace/custom-skills/electronic_wardrobe/
+```
+
+The folder should contain `SKILL.md`, `skill.yaml`, and the `references` folder.
+
+Then ask Muse:
+
+```text
+Use the electronic wardrobe skill to build my wardrobe.
+```
+
+Muse will ask about your preferred language, units, location, occasions, style preferences, and repeat rules before building your personal wardrobe app.
+
+## Example requests
+
+```text
+Build my electronic wardrobe in Spanish. Use centimeters, kilograms, and Celsius.
+```
+
+```text
+用简体中文搭建我的电子衣柜，身高用厘米，体重用公斤，温度用摄氏度。
+```
+
+```text
+用繁體中文搭建我的電子衣櫃，身高用英尺英寸，體重用磅，溫度用華氏度。
+```
+
+```text
+電子衣櫃を日本語で作ってください。身長はセンチメートル、体重はキログラムでお願いします。
+```
+
+More examples are in [examples/example-requests.md](examples/example-requests.md).
+
+## Privacy
+
+This skill contains instructions only. It does not contain anyone's clothing photos, personal photos, body data, location, or wear history. Each user builds a separate wardrobe inside their own Muse.
+
+Only upload a model reference photo and body data if you are comfortable doing so. Weight and body measurements are optional.
+
+## Repository contents
+
+- `SKILL.md`: instructions Muse follows
+- `skill.yaml`: skill name and description
+- `references/i18n.md`: language and unit selection rules
+- `references/app-spec.md`: screens, data model, and acceptance checks
+- `references/outfit-rules.md`: recommendation and repeat logic
+- `references/model-image.md`: model profile and image generation rules
+- `examples/example-requests.md`: requests in several languages
+
+## License
+
+MIT. See [LICENSE](LICENSE).
+
+---
+
+# Muse 电子衣柜 Skill
+
+用 Muse 搭建属于你自己的电子衣柜。你可以拍照或从相册批量存入衣服、鞋、包和配饰，按分类查看数量，并根据天气、场合、个人风格和最近穿过什么，获得每日穿搭建议。
+
+语言和单位都可以自己选。身高可选厘米或英尺英寸，体重可选公斤或磅，三围可选厘米或英寸，温度可选摄氏度或华氏度。
+
+安装时把本文件夹复制到 `~/workspace/custom-skills/electronic_wardrobe/`，然后对 Muse 说：“用电子衣柜 skill 帮我搭建衣柜。”
+
+本仓库只包含 skill 说明，不包含任何人的衣服照片、本人照片、身材数据、所在地或穿着记录。
