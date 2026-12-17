@@ -2,7 +2,7 @@
 
 ## Core screens
 
-- Today: weather, occasion picker, outfit options, styling notes, wear button, and model image action.
+- Today: weather, occasion picker, outfit options, styling notes, wear button, and model image action with standing and sitting pose choices.
 - Wardrobe: total count, category counts, search, filters, and item grid.
 - Add items: camera capture, repeated capture, album multi-select, grouped photos, recognition review, and save.
 - Item detail: all photos, editable tags, wear history, and delete.
@@ -13,7 +13,8 @@
 
 - `items`: id, name, category_id, subcategory, colors, seasons, warmth, formality, style_tags, occasion_tags, notes, created_at, updated_at.
 - `item_photos`: id, item_id, photo reference, sort order, is_primary.
-- `outfits`: id, date, occasion_id, item_ids, explanation, model_image reference, created_at.
+- `outfits`: id, date, occasion_id, item_ids, explanation, created_at.
+- `model_images`: id, outfit_id, pose (`standing` or `sitting`), image reference, pose notes, created_at. One outfit may have both a standing and a sitting image.
 - `wear_logs`: id, date, outfit_id, item_ids, notes.
 - `profile`: reference photo, height_cm, weight_kg, clothing_size, shoe_size, shoe_size_system, measurements_cm, fit notes.
 - `settings`: language name, locale, height unit, weight unit, measurement unit, temperature unit, shoe size system, location, timezone, repeat rules, style preferences, daily refresh time.
@@ -31,3 +32,4 @@ Store height in centimeters, weight in kilograms, measurements in centimeters, a
 - Log yesterday's outfit and confirm recommendations apply the repeat settings.
 - Switch occasion and confirm recommendations change appropriately.
 - Remove the model profile and confirm generated-image actions explain what is missing.
+- Generate standing and sitting model images for the same outfit and confirm both are saved with localized pose labels and the same outfit items.

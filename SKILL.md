@@ -74,6 +74,8 @@
 
 - Generate realistic full body images of the user wearing a selected outfit when they request one. Preserve identity, body proportions, and the main colors and shapes of the selected items as closely as the image tool allows.
 
+- Offer standing and sitting pose options, localized in the app language, and let the user generate one or both for the same outfit. The sitting pose should be relaxed and natural, for example leaning back on a sofa with legs crossed loosely, while still showing the full outfit head to shoes. Let the user refine pose details such as head direction, chin and gaze, hand positions, overall relaxation, outerwear sleeves being worn, and bag placement, then regenerate for their confirmation before replacing a saved image.
+
 - State that generated clothing texture, pattern, and fit may differ from the real items. Provide a retry path and a plain explanation when generation fails.
 
 - Keep generated images free of text unless the user asks for text. Write captions and controls in the selected app language.
@@ -82,7 +84,7 @@
 
 ## Verify before delivery
 
-- Test batch upload, grouped photos, item counts, category counts, editing, deletion, refresh persistence, language switching, weather loading, occasion switching, wear logging, repeat avoidance, and model image failure handling.
+- Test batch upload, grouped photos, item counts, category counts, editing, deletion, refresh persistence, language switching, weather loading, occasion switching, wear logging, repeat avoidance, and model image failure handling, and standing and sitting model pose generation for the same outfit.
 
 - Verify that test items and test profile data do not remain in the user’s live wardrobe.
 

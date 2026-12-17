@@ -31,7 +31,7 @@ Illustrative mockups with fictional items and a fictional model. Your own wardro
 - Daily outfits from clothes you actually own
 - Weather and occasion aware recommendations
 - Wear history with configurable repeat rules
-- Optional realistic full-body model images using your own reference photo and body data
+- Optional realistic full-body model images using your own reference photo and body data, in standing and relaxed sitting poses for the same outfit, with pose details you can refine
 - User-selected language, including languages beyond the built-in examples
 - User-selected height, weight, measurement, temperature, shoe-size, date, and time units
 - Private by design: your photos and body data stay in your own Muse wardrobe
@@ -103,7 +103,7 @@ MIT. See [LICENSE](LICENSE).
 
 语言和单位都可以自己选。身高可选厘米或英尺英寸，体重可选公斤或磅，三围可选厘米或英寸，温度可选摄氏度或华氏度。
 
-上方 Preview 是效果示意图，里面的衣服和模特都是虚构示例；你自己的电子衣柜会按你的衣服、语言、单位、所在地和风格偏好来搭建。
+上方 Preview 是效果示意图，里面的衣服和模特都是虚构示例；你自己的电子衣柜会按你的衣服、语言、单位、所在地和风格偏好来搭建。模特效果图可以生成站姿和放松的坐姿，同一套衣服两种姿势都可以，头部方向、手部姿势、包包摆放等细节也可以按你的要求调整后重新生成。
 
 安装时把本文件夹复制到 `~/workspace/custom-skills/electronic_wardrobe/`，然后对 Muse 说：“用电子衣柜 skill 帮我搭建衣柜。”
 
