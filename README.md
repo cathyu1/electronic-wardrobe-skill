@@ -12,9 +12,14 @@ Illustrative mockups with fictional items and a fictional model. Your own wardro
 | --- | --- |
 | <img src="assets/wardrobe-overview.webp" alt="Electronic wardrobe overview with total and category counts" width="320"> | <img src="assets/daily-outfit.webp" alt="Daily outfit recommendation based on weather and occasion" width="320"> |
 
-| Language and units | Model preview |
+| Language and units | Model preview, standing |
 | --- | --- |
-| <img src="assets/language-units.webp" alt="Language and unit settings" width="320"> | <img src="assets/model-preview.webp" alt="Realistic full-body model preview wearing a recommended outfit" width="320"> |
+| <img src="assets/language-units.webp" alt="Language and unit settings" width="320"> | <img src="assets/model-preview.webp" alt="Realistic full-body model preview wearing a recommended outfit, standing" width="320"> |
+
+<p align="center">
+  <img src="assets/model-preview-sitting.webp" alt="Realistic full-body model preview wearing a recommended outfit, sitting" width="320"><br>
+  <em>Model preview, sitting</em>
+</p>
 
 ## Features
 
