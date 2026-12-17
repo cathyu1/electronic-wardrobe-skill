@@ -31,6 +31,24 @@ Let the user rename display labels, add categories, or remove unused categories.
 5. Apply repeat rules before ranking the final options.
 6. If no complete outfit is possible, show the closest partial outfit and name the missing category.
 
+## Jewelry and accessory styling
+
+- Automatically suggest jewelry and accessories with every outfit: earrings,
+  necklace, bracelet, ring, watch, hair accessory, scarf, belt, or hat,
+  chosen to fit the outfit's colors, neckline, formality, occasion, and
+  weather.
+- Prefer accessories the user already owns and has saved in the wardrobe.
+  Link those suggestions to the real saved items.
+- When the user does not own a suitable piece, still recommend the kind of
+  piece that would complete the look, described specifically (for example
+  "small gold hoop earrings" or "a thin silver chain with a pearl pendant").
+  Mark these clearly as styling suggestions the user does not own yet, never
+  as wardrobe items, and do not count them in item counts or wear history.
+- Keep the total look balanced: suggest a few well-chosen pieces rather than
+  everything at once, and explain briefly why each piece works.
+- Model images may include the suggested accessories so the user can see the
+  complete look, including pieces they do not own yet.
+
 ## Repeat settings
 
 Make these configurable:

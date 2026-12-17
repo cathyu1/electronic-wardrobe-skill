@@ -66,6 +66,8 @@
 
 - Offer several meaningfully different outfit options with styling inspiration. Avoid presenting near duplicates as separate choices.
 
+- Automatically suggest jewelry and accessories with every outfit, preferring pieces the user already owns and has saved. When the user does not own a suitable piece, still recommend the kind of piece that would complete the look, clearly marked as a styling suggestion they do not own yet rather than a wardrobe item. Model images may include the suggested accessories.
+
 - Schedule a daily weather and outfit refresh only at a time and timezone the user accepts. Keep the refresh optional and easy to change or turn off.
 
 ## Generate model images
