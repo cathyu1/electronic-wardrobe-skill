@@ -4,7 +4,7 @@
 
 - Today: weather, occasion picker, outfit options, styling notes, wear button, and model image action with standing and sitting pose choices.
 - Wardrobe: total count, category counts, search, filters, and item grid using clean single-item product images as covers, plus a "generate all missing product images" action when some items lack one.
-- Add items: camera capture, repeated capture, album multi-select, grouped photos, recognition review, and save. After saving, a clean single-item product image (no person, no background) is generated automatically.
+- Add items: camera capture, repeated capture, album multi-select, grouped photos, recognition review, and save, plus a try-on photo option that starts a shopping candidate instead. After saving, a clean single-item product image (no person, no background) is generated automatically. A floating add button sits in the bottom-right corner above the bottom navigation menu.
 - Item detail: product image with generating/done/failed status, refinement notes and regenerate with confirmation before replacing, original photos, editable tags, wear history, and delete.
 - History: outfits worn by date.
 - Shopping try-on: candidate items the user is considering, with recognition review, optional store/price/size/notes, outfit combinations styled with owned items, model image preview, and considering/bought/passed status. Buying moves a candidate into the wardrobe.

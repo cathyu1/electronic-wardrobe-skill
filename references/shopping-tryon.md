@@ -6,6 +6,11 @@ never add it to the wardrobe, the item counts, or the wear history.
 
 ## Flow
 
+- Keep the try-on area as its own section, and also offer a try-on photo
+  option inside the main add-item flow so the user can start a candidate
+  from the same add button they use for wardrobe items. A floating add
+  button in the bottom-right corner, above the bottom navigation menu,
+  makes both entries reachable from every screen.
 - The user photographs or uploads a candidate item in the store, fitting
   room, or from a product page. Support several candidates at once and
   several photos of the same candidate.
