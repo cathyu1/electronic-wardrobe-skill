@@ -32,6 +32,8 @@
 
 - Provide search, category filters, item detail views, editing, deletion with confirmation, and a way to add or remove photos from an existing item.
 
+- Add a separate shopping try-on area for items the user is considering in a store or online. Read [the shopping try-on guide](references/shopping-tryon.md) before implementing it. Candidates are recognized and given clean single-item product images like wardrobe items, styled into outfits with items the user already owns, and can be previewed in standing and sitting model images, but they never count toward wardrobe totals or wear history until the user buys one and moves it into the wardrobe with one action.
+
 - Keep personal photos and body data private to the user. Do not seed the app with another person’s wardrobe, location, preferences, photos, or body data.
 
 ## Localize the experience

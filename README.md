@@ -33,6 +33,7 @@ Illustrative mockups with fictional items and a fictional model. Your own wardro
 - Weather and occasion aware recommendations
 - Automatic jewelry and accessory styling with every outfit, preferring pieces you own and suggesting pieces you do not own yet when they would complete the look
 - Wear history with configurable repeat rules
+- A shopping try-on area: photograph items in a store, style them with clothes you already own, preview them on your model images, and move them into your wardrobe only if you buy them
 - Optional realistic full-body model images using your own reference photo and body data, in standing and relaxed sitting poses for the same outfit, with pose details you can refine
 - User-selected language, including languages beyond the built-in examples
 - User-selected height, weight, measurement, temperature, shoe-size, date, and time units
@@ -91,6 +92,7 @@ Only upload a model reference photo and body data if you are comfortable doing s
 - `references/outfit-rules.md`: recommendation and repeat logic
 - `references/model-image.md`: model profile and image generation rules
 - `references/product-image.md`: clean single-item product image rules
+- `references/shopping-tryon.md`: shopping try-on area rules
 - `examples/example-requests.md`: requests in several languages
 - `assets/`: illustrative preview images for this README
 
@@ -106,7 +108,7 @@ MIT. See [LICENSE](LICENSE).
 
 语言和单位都可以自己选。身高可选厘米或英尺英寸，体重可选公斤或磅，三围可选厘米或英寸，温度可选摄氏度或华氏度。
 
-上方 Preview 是效果示意图，里面的衣服和模特都是虚构示例；你自己的电子衣柜会按你的衣服、语言、单位、所在地和风格偏好来搭建。衣服识别保存后会自动生成干净的单品图：无背景、无人物，只留单品本身在纯白底上，原始照片保留在详情页里。每套穿搭还会自动推荐首饰配饰搭配，优先用你已有的；你没有的也会推荐适合的款式，并标明是搭配建议。模特效果图可以生成站姿和放松的坐姿，同一套衣服两种姿势都可以，头部方向、手部姿势、包包摆放等细节也可以按你的要求调整后重新生成。
+上方 Preview 是效果示意图，里面的衣服和模特都是虚构示例；你自己的电子衣柜会按你的衣服、语言、单位、所在地和风格偏好来搭建。衣服识别保存后会自动生成干净的单品图：无背景、无人物，只留单品本身在纯白底上，原始照片保留在详情页里。每套穿搭还会自动推荐首饰配饰搭配，优先用你已有的；你没有的也会推荐适合的款式，并标明是搭配建议。还有一个商场试衣区：逛街时拍下想买的衣服，先和你衣柜里已有的衣服尝试搭配、生成模特效果图，合适买下后再一键加入衣柜，不买的不会算进衣柜数量。模特效果图可以生成站姿和放松的坐姿，同一套衣服两种姿势都可以，头部方向、手部姿势、包包摆放等细节也可以按你的要求调整后重新生成。
 
 安装时把本文件夹复制到 `~/workspace/custom-skills/electronic_wardrobe/`，然后对 Muse 说：“用电子衣柜 skill 帮我搭建衣柜。”
 

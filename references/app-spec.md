@@ -7,6 +7,7 @@
 - Add items: camera capture, repeated capture, album multi-select, grouped photos, recognition review, and save. After saving, a clean single-item product image (no person, no background) is generated automatically.
 - Item detail: product image with generating/done/failed status, refinement notes and regenerate with confirmation before replacing, original photos, editable tags, wear history, and delete.
 - History: outfits worn by date.
+- Shopping try-on: candidate items the user is considering, with recognition review, optional store/price/size/notes, outfit combinations styled with owned items, model image preview, and considering/bought/passed status. Buying moves a candidate into the wardrobe.
 - Profile and settings: model photo, body data, language, units, location, timezone, repeat rules, style preferences, and daily refresh.
 
 ## Data model
@@ -17,6 +18,7 @@
 - `outfits`: id, date, occasion_id, item_ids, explanation, created_at.
 - `model_images`: id, outfit_id, pose (`standing` or `sitting`), image reference, pose notes, created_at. One outfit may have both a standing and a sitting image.
 - `wear_logs`: id, date, outfit_id, item_ids, notes.
+- `tryon_candidates`: id, name, category_id, colors, seasons, style_tags, occasion_tags, photo references, product image reference and status, store, price, size_tried, notes, status (`considering`, `bought`, or `passed`), created_at. Candidates are excluded from wardrobe counts, recommendations, and wear history until bought.
 - `profile`: reference photo, height_cm, weight_kg, clothing_size, shoe_size, shoe_size_system, measurements_cm, fit notes.
 - `settings`: language name, locale, height unit, weight unit, measurement unit, temperature unit, shoe size system, location, timezone, repeat rules, style preferences, daily refresh time.
 - `weather_cache`: location, date, conditions, low and high temperature in Celsius, fetched_at.
@@ -36,3 +38,4 @@ Store height in centimeters, weight in kilograms, measurements in centimeters, a
 - Generate standing and sitting model images for the same outfit and confirm both are saved with localized pose labels and the same outfit items.
 - Save an item from a photo that includes a person or a busy background and confirm a clean single-item product image is generated with no person and no background, becomes the wardrobe cover, and the original photo remains on the item detail page.
 - Simulate a product image failure and confirm the original photo still shows with a retry action; regenerate and confirm the new image replaces the saved one only after user confirmation.
+- Add a shopping try-on candidate and confirm it is styled with owned items but does not change wardrobe counts; mark it bought and confirm it becomes a real wardrobe item, and confirm a passed candidate never enters the wardrobe.
