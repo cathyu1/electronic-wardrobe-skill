@@ -8,18 +8,17 @@ Choose your own app language and your own units. Height can be centimeters or fe
 
 Illustrative mockups with fictional items and a fictional model. Your own wardrobe app is built around your clothes, language, units, location, and style preferences.
 
-| Wardrobe overview | Daily outfit |
+| Wardrobe overview, clean single-item product images | Daily outfit with jewelry and accessory styling |
 | --- | --- |
-| <img src="assets/wardrobe-overview.webp" alt="Electronic wardrobe overview with total and category counts" width="320"> | <img src="assets/daily-outfit.webp" alt="Daily outfit recommendation based on weather and occasion" width="320"> |
+| <img src="assets/wardrobe-overview.webp" alt="Electronic wardrobe overview with total and category counts and clean single-item product images" width="320"> | <img src="assets/daily-outfit.webp" alt="Daily outfit recommendation with jewelry and accessory suggestions" width="320"> |
 
-| Language and units | Model preview, standing |
+| Shopping try-on | Language and units |
 | --- | --- |
-| <img src="assets/language-units.webp" alt="Language and unit settings" width="320"> | <img src="assets/model-preview.webp" alt="Realistic full-body model preview wearing a recommended outfit, standing" width="320"> |
+| <img src="assets/shopping-tryon.webp" alt="Shopping try-on area styling a candidate item with owned wardrobe items" width="320"> | <img src="assets/language-units.webp" alt="Language and unit settings" width="320"> |
 
-<p align="center">
-  <img src="assets/model-preview-sitting.webp" alt="Realistic full-body model preview wearing a recommended outfit, sitting" width="320"><br>
-  <em>Model preview, sitting</em>
-</p>
+| Model preview, standing | Model preview, sitting |
+| --- | --- |
+| <img src="assets/model-preview.webp" alt="Realistic full-body model preview wearing a recommended outfit, standing" width="320"> | <img src="assets/model-preview-sitting.webp" alt="Realistic full-body model preview wearing a recommended outfit, sitting" width="320"> |
 
 ## Features
 
