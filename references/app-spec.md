@@ -8,6 +8,7 @@
 - Item detail: product image with generating/done/failed status, refinement notes and regenerate with confirmation before replacing, original photos, editable tags, wear history, and delete.
 - History: outfits worn by date.
 - Shopping try-on: candidate items the user is considering, with recognition review, optional store/price/size/notes, outfit combinations styled with owned items, model image preview, and considering/bought/passed status. Buying moves a candidate into the wardrobe.
+- Travel packing: trip days, one or more destinations with dates, a hard total item limit, an occasion per day, historical-weather estimates per destination, day-by-day outfits reusing items across days, a packing checklist, model previews, and recording the trip into wear history.
 - Profile and settings: model photo, body data, language, units, location, timezone, repeat rules, style preferences, and daily refresh.
 
 ## Data model

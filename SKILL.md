@@ -34,6 +34,8 @@
 
 - Add a separate shopping try-on area for items the user is considering in a store or online. Read [the shopping try-on guide](references/shopping-tryon.md) before implementing it. Candidates are recognized and given clean single-item product images like wardrobe items, styled into outfits with items the user already owns, and can be previewed in standing and sitting model images, but they never count toward wardrobe totals or wear history until the user buys one and moves it into the wardrobe with one action. Keep the try-on area as its own section and also offer a try-on photo option in the main add-item flow, with a floating add button in the bottom-right corner above the bottom navigation menu.
 
+- Add a travel packing area. Read [the travel packing guide](references/travel-packing.md) before implementing it. From trip length, one or more destinations with dates, a hard total item limit counting clothes, shoes, bags, and accessories together, and an occasion for each day, plan day-by-day outfits from the wardrobe that deliberately reuse the same items across days to pack less, assuming laundry is available. Estimate each destination's weather from historical data when the trip is too far ahead for a forecast, and label it as an estimate. Include a packing checklist, standing and sitting model previews per day, and recording the trip's outfits into wear history afterwards.
+
 - Keep personal photos and body data private to the user. Do not seed the app with another person’s wardrobe, location, preferences, photos, or body data.
 
 ## Localize the experience
