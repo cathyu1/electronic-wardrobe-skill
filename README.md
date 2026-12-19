@@ -1,5 +1,9 @@
 # Electronic Wardrobe Skill for Muse
 
+![License: MIT](https://img.shields.io/badge/License-MIT-pink.svg)
+![Muse Skill](https://img.shields.io/badge/Muse-Skill-maroon.svg)
+![Languages: you choose](https://img.shields.io/badge/Language-you%20choose-lightgrey.svg)
+
 Build your own persistent electronic wardrobe with Muse. Photograph your clothes, shoes, bags, and accessories, organize them by category, and get daily outfit ideas based on the weather, the occasion, your style preferences, and what you wore recently.
 
 Choose your own app language and your own units. Height can be centimeters or feet and inches, weight can be kilograms or pounds, body measurements can be centimeters or inches, and temperature can be Celsius or Fahrenheit.
