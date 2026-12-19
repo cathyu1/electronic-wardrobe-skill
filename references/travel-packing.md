@@ -1,6 +1,8 @@
 # Travel Packing Area
 
 A separate travel area plans what to pack from the user's own wardrobe.
+It has its own entry in the bottom navigation menu, alongside Today,
+Wardrobe, Try-On, History, and Profile.
 
 ## Inputs
 

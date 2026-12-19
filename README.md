@@ -12,13 +12,17 @@ Illustrative mockups with fictional items and a fictional model. Your own wardro
 | --- | --- |
 | <img src="assets/wardrobe-overview.webp" alt="Electronic wardrobe overview with total and category counts and clean single-item product images" width="320"> | <img src="assets/daily-outfit.webp" alt="Daily outfit recommendation with jewelry and accessory suggestions" width="320"> |
 
-| Shopping try-on | Language and units |
+| Shopping try-on | Travel packing |
 | --- | --- |
-| <img src="assets/shopping-tryon.webp" alt="Shopping try-on area styling a candidate item with owned wardrobe items" width="320"> | <img src="assets/language-units.webp" alt="Language and unit settings" width="320"> |
+| <img src="assets/shopping-tryon.webp" alt="Shopping try-on area styling a candidate item with owned wardrobe items" width="320"> | <img src="assets/travel-packing.webp" alt="Travel packing area planning day-by-day outfits across destinations within an item limit" width="320"> |
 
-| Model preview, standing | Model preview, sitting |
+| Language and units | Model preview, standing |
 | --- | --- |
-| <img src="assets/model-preview.webp" alt="Realistic full-body model preview wearing a recommended outfit, standing" width="320"> | <img src="assets/model-preview-sitting.webp" alt="Realistic full-body model preview wearing a recommended outfit, sitting" width="320"> |
+| <img src="assets/language-units.webp" alt="Language and unit settings" width="320"> | <img src="assets/model-preview.webp" alt="Realistic full-body model preview wearing a recommended outfit, standing" width="320"> |
+
+| Model preview, sitting | |
+| --- | --- |
+| <img src="assets/model-preview-sitting.webp" alt="Realistic full-body model preview wearing a recommended outfit, sitting" width="320"> | |
 
 ## Features
 
