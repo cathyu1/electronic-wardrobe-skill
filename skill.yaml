@@ -1,5 +1,6 @@
 name: "electronic_wardrobe"
 title: "Electronic Wardrobe"
-description: "Build a persistent personal electronic wardrobe app (电子衣柜) with photo upload, categories and counts, weather and occasion based daily outfits, wear history, model images, and user selected language and units."
+description: "Build a persistent personal electronic wardrobe app (电子衣柜) with photo upload, categories and counts, weather and occasion based daily outfits, per-item styling chat, declutter and gap analysis, share cards, voice wear logging, an inspiration library, model images, and user selected language and units."
+version: "1.1.0"
 category: "Shopping"
 include_in_prompt: false

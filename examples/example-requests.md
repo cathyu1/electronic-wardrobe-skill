@@ -35,3 +35,21 @@ Crée ma garde-robe électronique en français. Utilise les centimètres pour la
 ## Custom language and mixed units
 
 Build my wardrobe in Thai. Use centimeters for height, pounds for weight, inches for measurements, and Fahrenheit for temperature.
+
+## Feature requests after building
+
+```text
+Add a monthly declutter report and tell me which pieces I can let go.
+```
+
+```text
+这件衣服怎么搭？帮我用衣柜里有的衣服配三套。
+```
+
+```text
+Analyze my wardrobe gaps: what should I buy next, and what should I stop buying?
+```
+
+```text
+把今天这套做成分享卡，主图用坐姿模特图。
+```

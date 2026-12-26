@@ -36,6 +36,12 @@
 
 - Add a travel packing area. Read [the travel packing guide](references/travel-packing.md) before implementing it. From trip length, one or more destinations with dates, a hard total item limit counting clothes, shoes, bags, and accessories together, and an occasion for each day, plan day-by-day outfits from the wardrobe that deliberately reuse the same items across days to pack less, assuming laundry is available. Estimate each destination's weather from historical data when the trip is too far ahead for a forecast, and label it as an estimate. Include a packing checklist, standing and sitting model previews per day, and recording the trip's outfits into wear history afterwards.
 
+- Add a monthly declutter report and a wardrobe gap analysis in the history/records area. Read [the declutter guide](references/declutter.md) and [the gap analysis guide](references/gap-analysis.md) before implementing them. The declutter report is generated on the 1st of each month and on demand, lists removable pieces, pieces that do not suit the user, and in-season pieces unworn for over three months (clock from the date added, counting in-season time only), judged from wear records with a reason per item, no disposition actions, and no automatic deletion. Gap analysis names one to three priority missing pieces with evidence, estimated new combinations, example outfits from owned items, and overstocked areas where buying more is not recommended.
+
+- Add per-item styling Q&A inside each item's detail page. Read [the item styling chat guide](references/item-styling-chat.md) before implementing it. Quick questions, free text, and follow-ups are answered with two or three outfits from owned items, weather, occasion, and wear-history aware, with save-outfit and standing/sitting model images, and chat history persisted per item.
+
+- Add an outfit inspiration library. Read [the inspiration guide](references/inspiration.md) before implementing it. The user saves liked outfit photos, videos, or links with tags and favorites, gets an AI breakdown of the outfit elements, and can recreate the look with owned items plus clearly labeled missing pieces. Inspirations never count toward wardrobe totals.
+
 - Keep personal photos and body data private to the user. Do not seed the app with another person’s wardrobe, location, preferences, photos, or body data.
 
 ## Localize the experience
@@ -74,6 +80,10 @@
 
 - Schedule a daily weather and outfit refresh only at a time and timezone the user accepts. Keep the refresh optional and easy to change or turn off.
 
+- Let the user log wear by voice: speak one sentence, transcribe it (with a typing fallback), fuzzy-match it to wardrobe items, and confirm or correct the matches before saving. Read [the voice recording guide](references/voice-record.md) before implementing it. Never save a wear log without confirmation.
+
+- Offer an outfit share card from daily outfits, styling-chat outfits, try-on outfits, travel day outfits, and wear history. Read [the share card guide](references/share-card.md) before implementing it. The vertical card offers layout choices and a main-image selector (product collage, standing model, sitting model, with in-card model-image generation), editable title and credit, and never includes location or body data.
+
 ## Generate model images
 
 - Read [the model image guide](references/model-image.md) before implementing model profiles or image generation.
@@ -90,9 +100,17 @@
 
 - Never require measurements that the user does not want to provide. Let them update or delete their reference photo and body data.
 
+## Keep generation fast and recoverable
+
+- Run independent generations in parallel instead of serial queues (for example standing and sitting model images together, and batch product images concurrently).
+- Cache results and never start a duplicate generation for an unchanged item or outfit.
+- Keep the UI non-blocking while generation runs, with clear progress state; the user can keep browsing.
+- Return outfit plans first and generate model images on demand per outfit, instead of making the user wait for images to see the plan.
+- Product image generation can get stuck. Any item generating for over ten minutes is flagged as possibly stuck, with a per-item "pause and regenerate" action and a one-tap "regenerate all" for every stuck item. Restarting voids the stuck attempt so a late result never overwrites the new one, and regenerated images still await confirmation before replacing a saved image.
+
 ## Verify before delivery
 
-- Test batch upload, grouped photos, item counts, category counts, editing, deletion, refresh persistence, language switching, weather loading, occasion switching, wear logging, repeat avoidance, and model image failure handling, and standing and sitting model pose generation for the same outfit. Also test clean single-item product image generation after saving an item: no person and no background, original photo retained, failure retry, and confirmation before a regenerated image replaces the saved one.
+- Test batch upload, grouped photos, item counts, category counts, editing, deletion, refresh persistence, language switching, weather loading, occasion switching, wear logging (including voice logging with confirm-before-save), repeat avoidance, model image failure handling, standing and sitting model pose generation for the same outfit, the monthly declutter report's in-season three-month rule, gap analysis evidence, per-item styling chat follow-ups, share-card main-image switching, inspiration saving from photo, video, and link, and stuck product-image recovery including regenerate-all. Also test clean single-item product image generation after saving an item: no person and no background, original photo retained, failure retry, and confirmation before a regenerated image replaces the saved one.
 
 - Verify that test items and test profile data do not remain in the user’s live wardrobe.
 

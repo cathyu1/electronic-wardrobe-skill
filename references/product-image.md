@@ -39,6 +39,20 @@ pile of snapshots.
 - When several photos are grouped under one item, generate the product
   image from the clearest photo and keep the rest as detail views.
 
+## Stuck generation recovery
+
+- Generation sometimes stalls. Any item still generating after ten
+  minutes is flagged as possibly stuck, with a prominent banner counting
+  stuck items.
+- Offer a per-item "pause and regenerate" action wherever a product image
+  is generating, including try-on candidates, plus a one-tap "regenerate
+  all (N items)" action that restarts every stuck generation at once
+  without interrupting items that are generating normally.
+- Restarting voids the stuck attempt: a late result from the old attempt
+  must never overwrite the new attempt or a saved image.
+- Regenerated images for items that already have a product image still
+  wait for the user's confirmation before replacing it.
+
 ## Privacy
 
 - Product images are derived from the user's own item photos and stay in the
